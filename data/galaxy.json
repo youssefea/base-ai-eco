@@ -125,6 +125,14 @@
           "website": "https://firecrawl.dev",
           "logoUrl": "https://logo.clearbit.com/firecrawl.dev",
           "twitter": "https://x.com/firecrawl_dev"
+        },
+        {
+          "id": "younanix",
+          "name": "Younanix",
+          "description": "Post-settlement usability and readiness audits for paid x402 APIs and MCP servers on Base.",
+          "website": "https://www.younanix.com",
+          "logoUrl": "https://www.younanix.com/favicon.png",
+          "twitter": "https://x.com/YounanixAI"
         }
       ]
     },
